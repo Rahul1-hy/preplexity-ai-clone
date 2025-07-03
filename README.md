@@ -40,3 +40,11 @@ npx shadcn@latest init
 - sidebar color #eff0eb
 - background color #f9faf5
 - primary color #1c7483
+
+## database psw
+-Monster@8851
+## use as
+**clerk for auth**
+- npm install @clerk/nextjs
+**buttonUI**
+- npx shadcn@latest
